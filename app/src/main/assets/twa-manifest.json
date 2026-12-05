@@ -1,0 +1,9 @@
+{
+    "name": "Apex Forge optimum",
+    "short_name": "Apex forge o",
+    "description": "TRAIN TRACK TRANSFORM",
+    "start_url": "https://apex-forge-optimum.dropshippingsdch2026.workers.dev/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
